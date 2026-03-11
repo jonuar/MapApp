@@ -1,0 +1,36 @@
+POST http://localhost:8800/api/pins HTTP/1.1
+Content-Type: application/json
+
+{
+    "username" : "Juan",
+    "title": "Madrid",
+    "desc": "Good tapas",
+    "rating": 3,
+    "long": 65441232,
+    "lat": 123434532    
+}
+
+###
+
+GET http://localhost:8800/api/pins HTTP/1.1
+
+###
+
+POST http://localhost:8800/api/users/register HTTP/1.1
+Content-Type: application/json
+
+{
+    "username" : "Pedro",
+    "email": "pedrito@gmail.com",
+    "password": "654321"    
+}
+
+
+###
+POST http://localhost:8800/api/users/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "username" : "Pedro",
+    "password": "654321"    
+}
