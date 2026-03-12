@@ -1,0 +1,64 @@
+.map {
+  width: 100vw;
+  height: 100vh;
+}
+
+.popup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.popup-title {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.popup-desc {
+  font-size: 12px;
+  color: #666;
+}
+
+.popup-rating {
+  font-size: 12px;
+  color: #f39c12;
+}
+
+.popup-user {
+  font-size: 10px;
+  color: #999;
+}
+
+.popup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 150px;
+}
+
+.popup-form input,
+.popup-form textarea {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.popup-form textarea {
+  resize: none;
+  height: 60px;
+}
+
+.popup-form button {
+  padding: 5px 10px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.popup-form button:hover {
+  background-color: #219150;
+}
