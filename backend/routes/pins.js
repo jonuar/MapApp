@@ -23,5 +23,29 @@ router.get('/', async (req, res) => {
     }
 });
 
+// Delete a pin
+router.delete('/:id', async (req, res) => {
+    try {
+        await Pin.findByIdAndDelete(req.params.id);
+        res.status(200).json("Pin eliminado");
+    } catch(err) {
+        res.status(500).json(err);
+    }
+});
+
+// Update a pin
+router.put('/:id', async (req, res) => {
+    try {
+        const updatedPin = await Pin.findByIdAndUpdate(
+            req.params.id,
+            req.body,
+            { new: true }
+        );
+        res.status(200).json(updatedPin);
+    } catch(err) {
+        res.status(500).json(err);
+    }
+});
+
 
 module.exports  = router

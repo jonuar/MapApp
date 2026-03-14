@@ -6,59 +6,154 @@
 .popup {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 6px;
+  min-width: 160px;
 }
 
 .popup-title {
-  font-weight: bold;
-  font-size: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #333;
 }
 
 .popup-desc {
-  font-size: 12px;
+  font-size: 13px;
   color: #666;
+  line-height: 1.4;
 }
 
 .popup-rating {
-  font-size: 12px;
+  font-size: 13px;
   color: #f39c12;
+  font-weight: 600;
 }
 
 .popup-user {
-  font-size: 10px;
+  font-size: 11px;
   color: #999;
 }
 
 .popup-form {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  min-width: 150px;
+  gap: 10px;
+  min-width: 180px;
 }
 
 .popup-form input,
 .popup-form textarea {
-  padding: 5px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 12px;
+  padding: 10px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 13px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.popup-form input:focus,
+.popup-form textarea:focus {
+  outline: none;
+  border-color: #667eea;
 }
 
 .popup-form textarea {
   resize: none;
-  height: 60px;
+  height: 70px;
 }
 
 .popup-form button {
-  padding: 5px 10px;
-  background-color: #27ae60;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
   color: white;
   border: none;
-  border-radius: 4px;
+  border-radius: 8px;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
 }
 
 .popup-form button:hover {
-  background-color: #219150;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(39, 174, 96, 0.4);
+}
+
+.pin-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.pin-actions button {
+  flex: 1;
+}
+
+.edit-pin-btn {
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.edit-pin-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(243, 156, 18, 0.4);
+}
+
+.delete-pin-btn {
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.delete-pin-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+/* Edit form specific buttons */
+.popup-form .pin-actions {
+  margin-top: 0;
+}
+
+.popup-form .update-pin-btn {
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #2980b9 0%, #3498db 100%);
+  font-size: 12px;
+}
+
+.popup-form .update-pin-btn:hover {
+  box-shadow: 0 5px 15px rgba(41, 128, 185, 0.4);
+}
+
+.popup-form .cancel-pin-btn {
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+  font-size: 12px;
+}
+
+.popup-form .cancel-pin-btn:hover {
+  box-shadow: 0 5px 15px rgba(149, 165, 166, 0.4);
+}
+
+/* Modern Leaflet popup styling */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-popup-content {
+  margin: 12px 15px;
 }

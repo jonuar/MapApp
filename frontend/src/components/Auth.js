@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import axios from 'axios';
 import './Auth.css';
 
+const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:8800/api';
+
 function Auth({ setCurrentUser }) {
   const [isLogin, setIsLogin] = useState(true);
   const [formData, setFormData] = useState({ username: '', email: '', password: '' });
@@ -12,14 +14,14 @@ function Auth({ setCurrentUser }) {
     setError('');
     try {
       if (isLogin) {
-        const res = await axios.post('http://localhost:8800/api/users/login', {
+        const res = await axios.post(`${API_URL}/users/login`, {
           username: formData.username,
           password: formData.password,
         });
         localStorage.setItem('user', JSON.stringify(res.data));
         setCurrentUser(res.data);
       } else {
-        const res = await axios.post('http://localhost:8800/api/users/register', formData);
+        const res = await axios.post(`${API_URL}/users/register`, formData);
         localStorage.setItem('user', JSON.stringify({ username: res.data.username, _id: res.data._id }));
         setCurrentUser({ username: res.data.username, _id: res.data._id });
       }
